@@ -1,0 +1,145 @@
+{
+  "skills": {
+    "cleanup-agent-skill": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "a3d27eb7236d1cfd53b085ec7cba23be2a1f4e791418483ce7a60b3b75275b5c",
+      "skillPath": "skills/productivity/cleanup-agent-skill/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "cleanup-code": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "77a5e3600c109269ab07bb14cdbab82bcdd187227cf67522402b12cfc966d1fe",
+      "skillPath": "skills/development/cleanup-code/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "cleanup-commit-history": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "274b7c3ceb9c544ed8cf3b6ecb1c1c2d93cb92dc4c0c03eda8eb7e40e23f8030",
+      "skillPath": "skills/development/cleanup-commit-history/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "compare-designs": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "b4dc6eac9d50c165fe1566136f15441d7e82f770d3496b9fb607040f0e3525bf",
+      "skillPath": "skills/development/compare-designs/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "create-implementation-plan": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "e740f9e9af23713be93d12bba729c84e8679861a8db718c179782e43c311b4e9",
+      "skillPath": "skills/development/create-implementation-plan/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "domain-modeling": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "b33a999a921c0739bb9086f93bc59a009a0d604cbbf458aae3247f29bf14a830",
+      "skillPath": "skills/development/domain-modeling/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "execute-plan": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "fb2eebbad40fac0c275aab8be768a8843c8acaf5c3c67a3f15942e00c49846ef",
+      "skillPath": "skills/development/execute-plan/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "fresh-eyes-review": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "565ff1093de71eb876c8882ccb21b5f6f172da5f9966225c948896c7e1352255",
+      "skillPath": "skills/development/fresh-eyes-review/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "grill-me": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "585da776e5a4a21a1756214e0fcda74fd73dc02825652925d7f9fa5fd38bd866",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "improve-codebase-architecture": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "c07b24695bd307431dc783649b56b12e9c484011ba9d977467681bde0dddde99",
+      "skillPath": "skills/development/improve-codebase-architecture/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "prepare-prompt": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "f0c7ee04b1f4f61141ded25030a42105655fa9d7b0946d2968035e4d721cde35",
+      "skillPath": "skills/productivity/prepare-prompt/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "pull-request": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "c76c150ed8264f6630dce94c204a9ad015b3a717889dcdfd5cd99d0a7d2dfaab",
+      "skillPath": "skills/development/pull-request/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "self-improve": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "b2ef636fbd72d870458b149eb36370b061456be129b66d09421d56c0f0bdd9ba",
+      "skillPath": "skills/productivity/self-improve/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "self-review": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "8b70e2d0881eedf1e1068a68d6239bcbd9690015051839890f24713515600d7e",
+      "skillPath": "skills/development/self-review/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "setup-project-skills": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "0468db49f5a0c864757797195a64768284a86156c775ed4e92d14b933af697a8",
+      "skillPath": "skills/development/setup-project-skills/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "to-design-doc": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "d9160b4067a2e15dc5a740d9a96afa691d5a9ea3544f0df1d2a501220108ba09",
+      "skillPath": "skills/development/to-design-doc/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "to-spec": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "b101f0296c10595b3d95e0f556c705a784d459886053e58f931197e34e4cb4fe",
+      "skillPath": "skills/development/to-spec/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "write-agent-skills": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "6b4ca6d6c8cde538ae71852c5ea4993d8d32519c7681ab3c2b2158ddcf2a4d64",
+      "skillPath": "skills/productivity/write-agent-skills/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "writing-for-agents": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "95668a3f6a05455d8865f7b9f590095582278d4460aa8cc89068da1688cccde6",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    },
+    "writing-for-humans": {
+      "commit": "c8ac82f5fa1162dacaea46842a0562e66e20083a",
+      "computedHash": "5e1ee3ff15e99adb50f06223d781eef43341c482a588c0a1148fa57510b50b89",
+      "skillPath": "skills/productivity/writing-for-humans/SKILL.md",
+      "source": "EliasWickander/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
